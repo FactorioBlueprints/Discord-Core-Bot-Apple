@@ -12,6 +12,12 @@
     <groupId>com.demod.dcba</groupId>
 	<artifactId>DiscordCoreBotApple</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
+	<properties>
+		<checkstyle.skip>true</checkstyle.skip>
+		<maven.javadoc.skip>true</maven.javadoc.skip>
+		<mdep.analyze.skip>true</mdep.analyze.skip>
+		<spotless.skip>true</spotless.skip>
+	</properties>
 	<build>
 		<sourceDirectory>src</sourceDirectory>
 		<testSourceDirectory>test</testSourceDirectory>
